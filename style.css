@@ -1,0 +1,18 @@
+body{
+    background-image: url(https://cdn.meutimao.com.br/_upload/wallpapers/neo_quimica_arena-wallpaper_em_4k_ds_3840x2160.jpg);
+    background-size: cover;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1{
+    background-color: rgba(19, 19, 20, 0.493);
+}
+
+p{
+    background-color: rgba(2, 2, 2, 0.411);
+    display: inline-block;
+    padding: 100px;
+    font-size: 15px;
+}
